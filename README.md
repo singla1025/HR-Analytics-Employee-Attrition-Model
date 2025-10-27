@@ -23,3 +23,4 @@ Developed a predictive HR Analytics system using Python (Pandas, Scikit-learn) a
 - `HR_Model_Accuracy_Report.pdf` – Model evaluation  
 - `HR_Analytics_Dashboard.pbix` – Power BI dashboard  
 - `README.md` – Project documentation
+- `Project Summary` - Details in slides 
